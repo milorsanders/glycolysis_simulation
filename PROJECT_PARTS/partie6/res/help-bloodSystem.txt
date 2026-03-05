@@ -1,0 +1,18 @@
+--------- Help ----------------
+CC : current control (in red)
+MW : mouse wheel
+RM: mouse right button
+CP : cursor position
+-------------------------------
+Space     : toggle pause
+D         : toggle debug mode
+MW        : Zoom
+Esc       : close window
+C         : reload config. file
+Arrows    : move simulation view
+R         : resets the simulation
+L         : switch to Lab view
+0 (zero)  : restart Capillary
+6         : grow to right from CP
+5         : grow to left from CP
+

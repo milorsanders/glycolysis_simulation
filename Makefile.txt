@@ -1,0 +1,28 @@
+rendu: normalize archive
+
+normalize:
+	@echo "FORMATAGE EN COURS (PATIENCE)"
+	@echo "AUTOMATIC FORMATTING STARTED (PLEASE BE PATIENT)"
+	astyle -A8 -s4 --suffix=none --recursive '*.cpp' '*.hpp'
+	@echo "FORMATAGE AUTOMATIQUE FINI!"
+	@echo "FORMATTING DONE!"	
+
+
+archive:
+	@echo "====================================================="
+	@echo "           MERCI DE CONTROLER LE CONTENU CI-DESSOUS  "
+	@echo "              PLEASE CHECK THE CONTENT BELOW         "
+	@echo "====================================================="
+	@zip -r glycolysis-${GROUPE}.zip SCIPER* JOURNAL* README* REPONSES* \
+	partie?/src partie*/extlib partie*/res  \
+	-x '*/gmon.out' -x '*/*~' -x '*/.svn/*' -x '*/core' -x '*/*.zip'\
+	-x '*/*.orig' -x '*/.git/*' -x '*/build*/*' -x '*/*.o' \
+	-x '*/*CMakeLists.txt.user*' -x '*/.DS_Store*'  -x  '*/*CMakeFiles*' \
+	-x '*/*CMakeCache.txt*' -x '*/\#*'
+	@echo "L'ARCHIVE glycolysis-${GROUPE}.zip EST CONSTRUITE"
+	@echo "MERCI DE LA CONTROLER AVANT DE LA SOUMETTRE SUR MOODLE"
+	@echo "EN PARTICULIER, CONTRÔLEZ LES MESSAGES EMIS PAR L'EXÉCUTION DE LA COMMANDE make"
+	@echo "THE ARCHIVE glycolysis-${GROUPE}.zip IS BUILT"
+	@echo "PLEASE CHECK ITS CONTENT BEFORE YOUR SUBMISSION IN MOODLE"
+	@echo "IN PARTICULAR, CHECK THE MESSAGES RESULTING FROM THE make COMMAND"
+	@du -h glycolysis-${GROUPE}.zip

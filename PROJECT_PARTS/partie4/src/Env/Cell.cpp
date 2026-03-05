@@ -1,0 +1,21 @@
+#include <Env/Cell.hpp>
+
+
+class CellsLayer;
+
+double Cell::getSubIdQuant(SubstanceId id) const
+{
+    return (*cellSub_)[id];
+}
+
+void Cell::updateSub(const Substance& sub)
+{
+    *cellSub_ += sub;
+}
+
+void Cell::takeFrom(SubstanceId id,Cell* cell,double fraction)
+{
+    Substance receiver;
+    (*cellSub_).uptakeOnGradient(fraction,receiver,id);
+    (*cell).updateSub(receiver);
+}

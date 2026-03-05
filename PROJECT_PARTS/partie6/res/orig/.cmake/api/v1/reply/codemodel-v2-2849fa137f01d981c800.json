@@ -1,0 +1,186 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Glycolysis_Inhibition_SSV_2024_FINAL",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "application::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-application-Debug-37d4790fd739a7179c92.json",
+					"name" : "application",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "application-run::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-application-run-Debug-12ac1040796386049050.json",
+					"name" : "application-run",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "bloodCellTest::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-bloodCellTest-Debug-807c311fa0967e67f0a8.json",
+					"name" : "bloodCellTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "bloodSystemTest::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-bloodSystemTest-Debug-c362ffc36acb10e9c4a6.json",
+					"name" : "bloodSystemTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "cageTest::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-cageTest-Debug-7d65420a1b00c81c4677.json",
+					"name" : "cageTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "cageTestWithAnimal::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-cageTestWithAnimal-Debug-9897a4ca2eef45f857fe.json",
+					"name" : "cageTestWithAnimal",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "circularBodyTest::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-circularBodyTest-Debug-8a08829e90cb0535aedd.json",
+					"name" : "circularBodyTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "consumableTest::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-consumableTest-Debug-19d7ecbcc3db68c81570.json",
+					"name" : "consumableTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "diffusionTest::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-diffusionTest-Debug-db95b2b5371aae9613e3.json",
+					"name" : "diffusionTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "drawOrganTest::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-drawOrganTest-Debug-1b3be92b4354d490d499.json",
+					"name" : "drawOrganTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "jsonTest::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-jsonTest-Debug-5ac91b44dea1daa48931.json",
+					"name" : "jsonTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "labTest::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-labTest-Debug-4c719192b4ff58297fcc.json",
+					"name" : "labTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "organTest::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-organTest-Debug-2cac8dee2730946eeaf4.json",
+					"name" : "organTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "substanceTest::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-substanceTest-Debug-999bf615388c55bcf20b.json",
+					"name" : "substanceTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "vec2dTest::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-vec2dTest-Debug-fd263848bf5d190e371f.json",
+					"name" : "vec2dTest",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/milor/OneDrive/Bureau/Glycolysis_Project/glycolysis-6/RENDU_FINAL/partie6/res/orig",
+		"source" : "C:/Users/milor/OneDrive/Bureau/Glycolysis_Project/glycolysis-6/RENDU_FINAL/partie6/src"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}
