@@ -1,6 +1,4 @@
-# Programmaton Orientée-objets (SV)
-
-## Readme du groupe 6 (Alexandre Flusin, Milo Sanders)
+# Graphical Simulation of Glycolysis and Effect of Medication on a Tumor
 
 For the CMake file in Part 6 we have uncommented only FinalApplication. All other tests are commented. Please uncomment in CMake in order to test.
 
